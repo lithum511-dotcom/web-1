@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bellissimo Italian Burnley | Authentic Italian Restaurant, 3 Parker Ln</title>
+<meta name="description" content="Bellissimo Italian Burnley – authentic Italian pizza, fresh pasta and desserts at 3 Parker Ln, Burnley BB11 2BY. Rated 4.7 on Google.">
+<link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bk:#0a0a08;--bk2:#14140f;--gold:#cfa84a;--cream:#f2e8d0;--olive:#3b4a2a;--warm:#fffaf0;--glass:rgba(255,250,240,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bk);color:var(--cream);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700}
+section{padding:84px 6vw}h2{font-size:clamp(2rem,5vw,3.1rem);color:var(--gold);text-align:center;margin:0 0 6px}
+.sub{text-align:center;opacity:.7;margin:0 0 38px}.wrap{max-width:1150px;margin:auto}
+a{color:var(--gold)}
+#load{position:fixed;inset:0;background:var(--bk);display:grid;place-items:center;z-index:99;transition:opacity .7s,visibility .7s;text-align:center}
+#load.off{opacity:0;visibility:hidden}#load i{display:block;width:46px;height:46px;margin:0 auto 14px;border:2px solid var(--gold);border-top-color:transparent;border-radius:50%;animation:rot 1s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+header.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;transition:.4s}
+header.nav.sc{background:rgba(10,10,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(207,168,74,.3)}
+.logo{font-size:1.5rem;color:var(--gold);text-decoration:none;letter-spacing:3px}
+nav{display:flex;gap:22px;align-items:center}nav a{color:var(--cream);text-decoration:none;font-size:.88rem}nav a:hover{color:var(--gold)}
+#burger{display:none;background:none;border:1px solid var(--gold);color:var(--gold);width:44px;height:44px;border-radius:10px;font-size:1.3rem}
+button,.btn{font:inherit;cursor:pointer;border:0;border-radius:40px;padding:13px 28px;font-weight:600;letter-spacing:1px;text-decoration:none;display:inline-block;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.gold{background:linear-gradient(135deg,#ecd48a,var(--gold));color:#1b1405}.gold:hover{transform:translateY(-3px);box-shadow:0 8px 26px rgba(207,168,74,.5)}
+.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}.ghost:hover{background:var(--gold);color:#111;transform:translateY(-3px)}
+.sm{padding:8px 16px;font-size:.8rem}.red{background:#6b1e1e;color:#fff}
+#hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;padding:110px 6vw 60px;background:linear-gradient(rgba(5,5,3,.72),rgba(5,5,3,.85)),var(--olive) center/cover;overflow:hidden}
+#hero .bgi{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s;z-index:0}#hero .bgi.on{opacity:1}
+#hero:after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(5,5,3,.62),rgba(5,5,3,.88));z-index:1}
+.hin{position:relative;z-index:3;max-width:860px}
+h1{font-size:clamp(3rem,13vw,7.5rem);margin:0;letter-spacing:.1em;line-height:1;animation:up 1.2s both .3s;background:linear-gradient(90deg,var(--cream),var(--gold),var(--cream));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hs{color:var(--gold);letter-spacing:.2em;font-weight:600;margin:16px 0;animation:up 1.2s both .6s;font-size:clamp(.8rem,2.4vw,1.05rem)}
+.hd{opacity:.85;margin:0 auto 30px;max-width:560px;animation:up 1.2s both .9s}.hb{animation:up 1.2s both 1.2s}
+@keyframes up{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+.pt{position:absolute;z-index:2;bottom:-10px;width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:0;animation:fl linear infinite;will-change:transform}
+@keyframes fl{10%{opacity:.8}to{transform:translateY(-105vh);opacity:0}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+.glass{background:var(--glass);backdrop-filter:blur(14px);border:1px solid rgba(207,168,74,.25);border-radius:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:30px}
+.tabs button{background:var(--glass);color:var(--cream);border:1px solid rgba(207,168,74,.3);padding:9px 16px;font-size:.84rem;min-height:44px}.tabs .on{background:var(--gold);color:#111}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{overflow:hidden;transition:transform .4s,box-shadow .4s,border-color .4s}.card:hover{transform:translateY(-8px);box-shadow:0 18px 38px rgba(207,168,74,.18);border-color:var(--gold)}
+.ph{height:180px;background:linear-gradient(135deg,var(--olive),#15150f);overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.card:hover .ph img{transform:scale(1.1)}
+.cb{padding:16px}.cb h3{margin:0 0 4px;font-size:1.4rem}.cb p{margin:0 0 12px;opacity:.7;font-size:.88rem;min-height:2.6em}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.price{color:var(--gold);font-weight:700;font-size:1.15rem}
+.note{font-size:.8rem;opacity:.65}
+#feat{background:var(--bk2)}.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px}
+.fc{border:2px solid var(--gold);border-radius:20px;overflow:hidden;background:#0d0d09;transition:transform .4s,box-shadow .4s}.fc:hover{transform:translateY(-8px);box-shadow:0 0 30px rgba(207,168,74,.35)}
+.fc .ph{height:260px}.fc .cb{padding:20px}.tag{color:var(--gold);letter-spacing:.2em;font-size:.72rem;font-weight:600;text-transform:uppercase}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:36px;align-items:center}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.gal figure{margin:0;height:240px;overflow:hidden;border-radius:14px;position:relative;background:var(--olive)}.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s,filter .8s;filter:brightness(.85)}
+.gal figure:hover img{transform:scale(1.12);filter:brightness(1.05)}.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:.85rem}
+.rate{text-align:center;padding:40px 20px;max-width:560px;margin:auto}.big{font-size:4.2rem;color:var(--gold);line-height:1}.stars{color:var(--gold);letter-spacing:4px;font-size:1.4rem}
+input,select,textarea{width:100%;padding:12px 14px;margin:4px 0 10px;border-radius:10px;border:1px solid rgba(207,168,74,.4);background:#0e0e0a;color:var(--cream);font:inherit;font-size:16px}
+label{font-size:.82rem;opacity:.85}.err{color:#ff9d8f;font-size:.82rem;min-height:1.2em}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.res{margin-top:14px;padding:16px;border-radius:12px;border:1px solid var(--gold);background:rgba(207,168,74,.08);display:none;white-space:pre-line}
+#cartbtn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;box-shadow:0 6px 24px rgba(0,0,0,.6)}
+#cartbtn.bump{animation:bump .4s}@keyframes bump{50%{transform:scale(1.22)}}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(430px,100%);background:var(--bk2);z-index:70;transform:translateX(105%);transition:transform .45s cubic-bezier(.7,0,.2,1);padding:22px;overflow:auto;border-left:1px solid var(--gold);visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+.ci{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #2c2c22}
+.q button{padding:0;width:34px;height:34px;border-radius:8px;background:#2c2c22;color:var(--cream)}
+footer{text-align:center;padding:50px 6vw calc(40px + env(safe-area-inset-bottom,0px));border-top:1px solid rgba(207,168,74,.3);background:#060605}footer a{margin:0 8px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:820px){#burger{display:block}nav{position:fixed;top:68px;left:0;right:0;flex-direction:column;background:rgba(10,10,8,.97);padding:20px;gap:6px;transform:translateY(-130%);transition:.4s;border-bottom:1px solid var(--gold)}nav.open{transform:none}nav a{padding:12px;font-size:1rem}.f2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<div id="load" role="status"><div><i></i><span class="serif logo">BELLISSIMO</span></div></div>
+<header class="nav" id="hd"><a class="logo serif" href="#hero">BELLISSIMO</a><button id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="nav"><a href="#menu">Menu</a><a href="#feat">Specials</a><a href="#book">Reservations</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a class="btn gold sm" href="#book">Book a Table</a></nav></header>
+
+<div id="hero"><div class="hin"><h1>BELLISSIMO</h1><p class="hs">AUTHENTIC ITALIAN TASTE IN THE HEART OF BURNLEY</p>
+<p class="hd">Experience the passion of Italian cuisine, freshly prepared food and unforgettable flavours.</p>
+<div class="hb"><a class="btn gold" href="#menu">EXPLORE OUR MENU</a> <a class="btn ghost" href="#book">BOOK A TABLE</a></div></div></div>
+
+<section id="menu"><div class="wrap"><h2 class="rv">Our Menu</h2><p class="sub">Order online for collection or delivery · <b>prices shown are placeholders until confirmed</b></p>
+<div class="tabs" id="tabs" role="tablist"></div><div class="grid" id="grid"></div></div></section>
+
+<section id="feat"><div class="wrap"><h2 class="rv">Signature Dishes</h2><p class="sub">Our Italian favourites</p><div class="fg" id="fg"></div></div></section>
+
+<section id="book"><div class="wrap two"><div class="rv"><h2 style="text-align:left">Reserve a Table</h2><p>Join us for an evening of genuine Italian hospitality. Fill in the form and we’ll show you exactly how to send your request to the restaurant.</p><p class="note">Your request is not a confirmed booking until the restaurant replies.</p></div>
+<form class="glass rv" style="padding:24px" id="rf" novalidate><div class="f2"><div><label for="r-n">Name</label><input id="r-n" autocomplete="name"></div><div><label for="r-p">Phone</label><input id="r-p" type="tel" autocomplete="tel"></div></div>
+<label for="r-e">Email</label><input id="r-e" type="email" autocomplete="email"><div class="f2"><div><label for="r-d">Date</label><input id="r-d" type="date"></div><div><label for="r-t">Time</label><input id="r-t" type="time"></div></div>
+<label for="r-g">Guests</label><select id="r-g"></select><label for="r-s">Special requests</label><textarea id="r-s" rows="2"></textarea>
+<div class="err" id="r-err" role="alert"></div><button class="btn gold" type="submit" style="width:100%">BOOK YOUR TABLE</button><div class="res" id="r-res"></div></form></div></section>
+
+<section id="gallery" style="background:var(--bk2)"><div class="wrap"><h2 class="rv">Gallery</h2><p class="sub">A taste of Italy</p><div class="gal" id="gal"></div></div></section>
+
+<section id="about"><div class="wrap two"><div class="rv"><h2 style="text-align:left">A TASTE OF ITALY</h2><p>Italian food is about simple, honest ingredients treated with respect: ripe tomatoes, fragrant basil, creamy mozzarella, fresh pasta and a generous pour of olive oil.</p><p>At Bellissimo Italian Burnley we share that passion — freshly prepared dishes, authentic flavours and a warm welcome for everyone who walks through the door.</p></div>
+<div class="grid rv" style="grid-template-columns:1fr 1fr"><div class="glass cb" style="text-align:center">🍅<br><b>Fresh Ingredients</b></div><div class="glass cb" style="text-align:center">🍕<br><b>Authentic Flavours</b></div><div class="glass cb" style="text-align:center">👨‍🍳<br><b>Passion for Cooking</b></div><div class="glass cb" style="text-align:center">🤝<br><b>Welcoming Dining</b></div></div></div></section>
+
+<section id="reviews" style="background:var(--bk2)"><div class="wrap"><h2 class="rv">Loved by Burnley</h2><div class="glass rate rv"><div class="big serif">4.7 <small style="font-size:1.4rem;opacity:.7">/ 5</small></div><div class="stars" aria-label="4.7 out of 5 stars">★★★★★</div><p><b>336 Google Reviews</b></p><p class="note">Rating from supplied business information. Read what guests are saying on Google.</p><a class="btn gold sm" id="gr" target="_blank" rel="noopener">Read Google Reviews</a></div></div></section>
+
+<section id="contact"><div class="wrap two"><div class="rv"><h2 style="text-align:left">Visit Us</h2><p class="serif" style="font-size:1.6rem;color:var(--gold);margin:0">Bellissimo Italian Burnley</p><p>3 Parker Ln,<br>Burnley BB11 2BY,<br>United Kingdom.</p><p>Phone: <a href="tel:+441282788689">+44 1282 788689</a></p>
+<p><a class="btn gold sm" href="tel:+441282788689">📞 Call Now</a> <a class="btn ghost sm" id="dir" target="_blank" rel="noopener">Get Directions</a></p>
+<h3 style="margin:22px 0 6px">Opening Hours <span class="note">(placeholder – edit in code)</span></h3><table id="hrs" style="width:100%;max-width:340px"></table>
+<p style="margin-top:18px"><a id="s1" target="_blank" rel="noopener">Facebook</a> · <a id="s2" target="_blank" rel="noopener">Instagram</a> · <a id="s3" target="_blank" rel="noopener">TikTok</a></p></div>
+<form class="glass rv" style="padding:24px" id="cf" novalidate><h3 style="margin-top:0">Send a message</h3><label for="c-n">Name</label><input id="c-n"><label for="c-e">Email</label><input id="c-e" type="email"><label for="c-m">Message</label><textarea id="c-m" rows="4"></textarea>
+<div class="err" id="c-err" role="alert"></div><button class="btn gold" type="submit" style="width:100%">SEND MESSAGE</button><div class="res" id="c-res"></div></form></div></section>
+
+<footer><p class="serif logo" style="font-size:1.8rem">BELLISSIMO ITALIAN BURNLEY</p><p>3 Parker Ln, Burnley BB11 2BY · <a href="tel:+441282788689">+44 1282 788689</a></p>
+<p><a id="f1" target="_blank" rel="noopener">Facebook</a><a id="f2" target="_blank" rel="noopener">Instagram</a><a id="f3" target="_blank" rel="noopener">TikTok</a></p><p class="note">© <span id="yr"></span> Bellissimo Italian Burnley. All rights reserved.</p></footer>
+
+<button class="btn gold" id="cartbtn" aria-label="Open basket">🛒 Basket (<span id="cc">0</span>)</button>
+<aside class="drawer" id="drawer" aria-label="Basket"><div class="row"><h2 style="margin:0;text-align:left">Your Order</h2><button class="red sm" id="cx" aria-label="Close basket">✕</button></div><div id="cl"></div>
+<h3 style="text-align:right">Total: <span class="price" id="tot">£0.00</span></h3>
+<form id="of" novalidate><label for="o-n">Name</label><input id="o-n" autocomplete="name"><label for="o-p">Phone</label><input id="o-p" type="tel" autocomplete="tel">
+<label for="o-t">Collection or delivery</label><select id="o-t"><option value="collection">Collection</option><option value="delivery">Delivery</option></select>
+<div id="al" hidden><label for="o-a">Delivery address</label><textarea id="o-a" rows="2" autocomplete="street-address"></textarea></div>
+<div class="err" id="o-err" role="alert"></div><button class="btn gold" type="submit" style="width:100%">REVIEW ORDER</button></form><div class="res" id="o-res"></div></aside>
+
+<script>
+/* ===== EDIT ME ===== */
+const PHONE="+44 1282 788689",TEL="tel:+441282788689",EMAIL="",ADDR="3 Parker Ln, Burnley BB11 2BY, United Kingdom";
+const HOURS=[["Monday – Thursday","TBC"],["Friday – Saturday","TBC"],["Sunday","TBC"]];
+const Q=encodeURIComponent("Bellissimo Italian Burnley "+ADDR);
+const SOCIAL={fb:"https://www.facebook.com/search/top?q=Bellissimo%20Italian%20Burnley",ig:"https://www.google.com/search?q=Bellissimo+Italian+Burnley+instagram",tt:"https://www.tiktok.com/search?q=Bellissimo%20Italian%20Burnley"};
+const U=(id,w)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w||700}&q=70`;
+const IMG={pizza:"1513104890138-7c749659a591",marg:"1574071318508-1cdbab80d002",pep:"1565299624946-b28f40a0ae38",cheese:"1513104890138-7c749659a591",pasta:"1621996346565-e3dbc646d9a9",carb:"1551183053-bf91a1d81141",bread:"1573140247632-f8fd74997d5c",tira:"1571877227200-a0d98ea607e9",starter:"1572695157366-5e585ab2b69f",drink:"1622483767028-3f66f32aef97",room:"1414235077428-338989a2e8c0",room2:"1555396273-367ea4eb4db5"};
+/* Prices are PLACEHOLDERS (GBP) until the restaurant confirms. */
+const MENU=[
+["Authentic Italian Pizza","Margherita Pizza","Tomato, mozzarella and fresh basil",8.5,"marg"],["Authentic Italian Pizza","Pepperoni Pizza","Tomato, mozzarella and pepperoni",9.5,"pep"],["Authentic Italian Pizza","Four Cheese Pizza","A rich blend of four Italian-style cheeses",10.5,"cheese"],
+["Fresh Pasta","Spaghetti Bolognese","Spaghetti with slow-cooked beef ragù",9.5,"pasta"],["Fresh Pasta","Creamy Carbonara","Silky creamy sauce with pancetta",10.5,"carb"],
+["Italian Starters","Bruschetta (sample item)","Toasted bread, tomato and basil",5.5,"starter"],["Garlic Bread","Garlic Bread","Warm, buttery and fragrant",4.5,"bread"],
+["Delicious Desserts","Tiramisu","Coffee-soaked layers with mascarpone cream",5.5,"tira"],["Soft Drinks","Soft Drink (sample item)","Ask for today’s selection",2.5,"drink"]].map((a,i)=>({id:"m"+i,cat:a[0],name:a[1],desc:a[2],price:a[3],img:a[4]}));
+const CATS=[...new Set(MENU.map(m=>m[0]||m.cat))];
+const HERO=[IMG.pizza,IMG.marg,IMG.pasta];
+const GAL=[["Italian Pizza",IMG.pep],["Fresh Pasta",IMG.pasta],["Restaurant Interior",IMG.room],["Delicious Desserts",IMG.tira],["Italian Food Presentation",IMG.carb]];
+const FEAT=[["Chef’s Special","m3"],["Most Popular Dishes","m0"],["Italian Classics","m7"]];
+/* ==================== */
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const gbp=n=>"£"+n.toFixed(2),cart={};let cat=CATS[0];
+const im=(k,w)=>`<img src="${U(IMG[k]||k,w)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">`;
+$("#yr").textContent=new Date().getFullYear();$("#gr").href="https://www.google.com/maps/search/?api=1&query="+Q;$("#dir").href="https://www.google.com/maps/dir/?api=1&destination="+Q;
+$("#s1").href=$("#f1").href=SOCIAL.fb;$("#s2").href=$("#f2").href=SOCIAL.ig;$("#s3").href=$("#f3").href=SOCIAL.tt;
+$("#hrs").innerHTML=HOURS.map(h=>`<tr><td>${esc(h[0])}</td><td style="text-align:right">${esc(h[1])}</td></tr>`).join("");
+$("#r-g").innerHTML=[...Array(12)].map((_,i)=>`<option>${i+1} guest${i?"s":""}</option>`).join("")+"<option>13+ guests (call us)</option>";
+$("#tabs").innerHTML=CATS.map(c=>`<button role="tab" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+function drawMenu(){document.querySelectorAll("#tabs button").forEach(b=>{b.classList.toggle("on",b.dataset.c===cat);b.setAttribute("aria-selected",b.dataset.c===cat)});
+ $("#grid").innerHTML=MENU.filter(m=>m.cat===cat).map(m=>`<article class="glass card"><div class="ph">${im(m.img)}</div><div class="cb"><h3>${esc(m.name)}</h3><p>${esc(m.desc)}</p><div class="row"><span class="price">${gbp(m.price)}</span><button class="btn gold sm" data-add="${m.id}">Add to Basket</button></div></div></article>`).join("")}
+$("#tabs").onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;drawMenu()}};
+$("#fg").innerHTML=FEAT.map(f=>{const m=MENU.find(x=>x.id===f[1]);return `<article class="fc rv"><div class="ph">${im(m.img,900)}</div><div class="cb"><div class="tag">${f[0]}</div><h3 style="font-size:1.7rem">${esc(m.name)}</h3><p>${esc(m.desc)}</p><div class="row"><span class="price">${gbp(m.price)}</span><button class="btn gold sm" data-add="${m.id}">Add to Basket</button></div></div></article>`}).join("");
+$("#gal").innerHTML=GAL.map(g=>`<figure class="rv">${im(g[1],700)}<figcaption>${g[0]}</figcaption></figure>`).join("");
+document.addEventListener("click",e=>{const id=e.target.dataset.add;if(!id)return;const m=MENU.find(x=>x.id===id);cart[id]=cart[id]||{m,q:0};cart[id].q++;drawCart();const b=$("#cartbtn");b.classList.remove("bump");void b.offsetWidth;b.classList.add("bump")});
+const total=()=>Object.values(cart).reduce((s,i)=>s+i.q*i.m.price,0);
+function drawCart(){const l=Object.values(cart);$("#cc").textContent=l.reduce((s,i)=>s+i.q,0);$("#tot").textContent=gbp(total());
+ $("#cl").innerHTML=l.length?l.map(i=>`<div class="ci"><div><b>${esc(i.m.name)}</b><br><span class="note">${gbp(i.m.price)} each</span></div><div class="q"><button data-d="${i.m.id}" aria-label="Decrease quantity">−</button> ${i.q} <button data-u="${i.m.id}" aria-label="Increase quantity">+</button> <button data-r="${i.m.id}" aria-label="Remove" class="red">✕</button></div></div>`).join(""):"<p class='note'>Your basket is empty.</p>"}
+$("#cl").onclick=e=>{const t=e.target.dataset,id=t.d||t.u||t.r;if(!id)return;if(t.u)cart[id].q++;if(t.d&&--cart[id].q<1)delete cart[id];if(t.r)delete cart[id];drawCart()};
+const open=v=>$("#drawer").classList.toggle("open",v);$("#cartbtn").onclick=()=>open(true);$("#cx").onclick=()=>open(false);
+$("#o-t").onchange=e=>$("#al").hidden=e.target.value!=="delivery";
+const okPhone=p=>/^[+\d][\d\s()-]{7,17}$/.test(p),okMail=m=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m);
+/* No backend: nothing is ever sent or "confirmed" here. We prepare the request and show how to send it. */
+function result(box,title,text,subject){box.style.display="block";box.innerHTML="";const b=document.createElement("div");b.innerHTML=`<b>${esc(title)}</b>`;box.append(b,text+"\n\n");
+ const a=(h,t,c)=>{const x=document.createElement("a");x.href=h;x.textContent=t;x.className="btn "+c+" sm";x.style.margin="4px 6px 0 0";box.append(x)};
+ a(TEL,"📞 Call "+PHONE,"gold");if(EMAIL)a("mailto:"+EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(text),"✉ Email this","ghost");
+ const c=document.createElement("button");c.className="btn ghost sm";c.textContent="Copy details";c.onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>c.textContent="Copied ✓",()=>c.textContent="Copy not available")};box.append(c);box.scrollIntoView({block:"nearest"})}
+$("#of").onsubmit=e=>{e.preventDefault();const n=$("#o-n").value.trim(),p=$("#o-p").value.trim(),t=$("#o-t").value,a=$("#o-a").value.trim(),er=$("#o-err");er.textContent="";
+ if(!Object.keys(cart).length)return er.textContent="Your basket is empty.";if(n.length<2)return er.textContent="Please enter your name.";if(!okPhone(p))return er.textContent="Please enter a valid phone number.";if(t==="delivery"&&a.length<6)return er.textContent="Please enter a delivery address.";
+ const txt=`Order (${t}) for ${n}, ${p}${t==="delivery"?"\nAddress: "+a:""}\n`+Object.values(cart).map(i=>`${i.q} × ${i.m.name} – ${gbp(i.q*i.m.price)}`).join("\n")+`\nTotal: ${gbp(total())} (prices provisional)`;
+ result($("#o-res"),"Order NOT yet sent","This website can’t send orders by itself, so nothing has been received by the restaurant. To place your order, call us with the details below"+(EMAIL?" or email them":"")+". An order is only confirmed once the restaurant tells you so.\n\n"+txt,"Order from website")};
+$("#rf").onsubmit=e=>{e.preventDefault();const g=id=>$(id).value.trim(),er=$("#r-err");er.textContent="";const d=g("#r-d");
+ if(g("#r-n").length<2)return er.textContent="Please enter your name.";if(!okPhone(g("#r-p")))return er.textContent="Please enter a valid phone number.";if(!okMail(g("#r-e")))return er.textContent="Please enter a valid email address.";
+ if(!d||d<new Date().toISOString().slice(0,10))return er.textContent="Please choose a date from today onwards.";if(!g("#r-t"))return er.textContent="Please choose a time.";
+ const txt=`Table request: ${g("#r-n")} (${g("#r-p")}, ${g("#r-e")})\n${d} at ${g("#r-t")}, ${$("#r-g").value}${g("#r-s")?"\nRequests: "+g("#r-s"):""}`;
+ result($("#r-res"),"Request NOT yet sent","This website can’t send bookings by itself, so your table is not reserved. Please call the restaurant with these details"+(EMAIL?" or email them":"")+" and wait for confirmation.\n\n"+txt,"Table reservation request")};
+$("#cf").onsubmit=e=>{e.preventDefault();const er=$("#c-err");er.textContent="";
+ if($("#c-n").value.trim().length<2)return er.textContent="Please enter your name.";if(!okMail($("#c-e").value.trim()))return er.textContent="Please enter a valid email address.";if($("#c-m").value.trim().length<5)return er.textContent="Please write a message.";
+ result($("#c-res"),"Message NOT yet sent","This website can’t send messages by itself. Please call us"+(EMAIL?" or email this message":"")+".\n\n"+`From ${$("#c-n").value.trim()} (${$("#c-e").value.trim()}):\n${$("#c-m").value.trim()}`,"Website enquiry")};
+/* nav, loader, reveal, hero slides, particles */
+const hd=$("#hd"),bg=$("#burger"),nv=$("#nav");addEventListener("scroll",()=>hd.classList.toggle("sc",scrollY>40),{passive:true});
+bg.onclick=()=>{const o=nv.classList.toggle("open");bg.setAttribute("aria-expanded",o)};nv.onclick=e=>{if(e.target.tagName==="A"){nv.classList.remove("open");bg.setAttribute("aria-expanded",false)}};
+addEventListener("keydown",e=>{if(e.key==="Escape"){open(false);nv.classList.remove("open")}});
+addEventListener("load",()=>setTimeout(()=>$("#load").classList.add("off"),700));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+function rv(){document.querySelectorAll(".rv:not(.in)").forEach(el=>io.observe(el))}
+const hero=$("#hero");HERO.forEach((k,i)=>{const m=document.createElement("img");m.className="bgi"+(i?"":" on");m.alt="";m.src=U(k,1400);m.decoding="async";m.onerror=()=>m.remove();hero.prepend(m)});
+let hi=0;setInterval(()=>{const s=hero.querySelectorAll(".bgi");if(s.length<2)return;s[hi%s.length].classList.remove("on");hi++;s[hi%s.length].classList.add("on")},6000);
+for(let i=0;i<14;i++){const p=document.createElement("span");p.className="pt";p.setAttribute("aria-hidden","true");p.style.left=Math.random()*100+"%";p.style.animationDuration=8+Math.random()*10+"s";p.style.animationDelay=-Math.random()*12+"s";hero.appendChild(p)}
+drawMenu();drawCart();rv();
+</script></body></html>
